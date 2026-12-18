@@ -1,5 +1,5 @@
 #! /bin/bash
-yum install httpd git -y
+yum install httpd git -y 
 systemctl start httpd
 systemctl status httpd
 chkconfig httpd on
