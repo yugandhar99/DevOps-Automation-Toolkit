@@ -2,7 +2,7 @@
 
 # Update the system
 apt-get update
-apt-get upgrade -y 
+apt-get upgrade -y
 
 # Install Docker dependencies
 apt-get install -y apt-transport-https ca-certificates curl software-properties-common
