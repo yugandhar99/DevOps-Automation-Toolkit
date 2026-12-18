@@ -1,5 +1,5 @@
 #! /bin/bash
-sudo apt update -y
+sudo apt update -y 
 sudo apt install -y openjdk-17-jdk
 java -version
 curl -fsSL https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key | sudo tee \
