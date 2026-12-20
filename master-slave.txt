@@ -1,5 +1,5 @@
 
-MASTER AND SLAVE: 
+MASTER AND SLAVE:
 it is used to distribute the builds.
 it reduce the load on jenkins server.
 communication blw master and slave is ssh.
