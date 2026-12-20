@@ -1,6 +1,6 @@
 STEP-0: CREATE EC2 AND S3 BUCKET ON SAME REGION (bucket name: -----------.k8s.local)
 
-STEP-1: INSTALL CLI & GIVING PERMISSIONS (IAM) 
+STEP-1: INSTALL CLI & GIVING PERMISSIONS (IAM)
 
 KOps Is a third party tool if it want to create infrastructure on aws
 aws need to give permission for it so we can use IAM user to allocate permission for the kops tool
