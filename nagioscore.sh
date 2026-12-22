@@ -1,4 +1,4 @@
-#INSTALLING PREREQUISTES 
+#INSTALLING PREREQUISTES
 apt install wget unzip vim curl gcc openssl build-essential libgd-dev libssl-dev libapache2-mod-php php-gd php apache2 -y
 
 #INSTALL NAGIOS CORE:
