@@ -1,4 +1,4 @@
-- hosts: test 
+- hosts: test
   tasks:
     - name: installing apache server
       yum: name=httpd state=present
