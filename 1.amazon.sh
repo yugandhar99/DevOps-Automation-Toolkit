@@ -1,4 +1,4 @@
-#! /bin/bash 
+#! /bin/bash
 sudo -i
 apt update
 apt install apache2  git -y
